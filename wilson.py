@@ -7,7 +7,7 @@ def run_greeting() -> None:
     user_input = input("Ange kodord: ").strip().lower()
 
     if user_input == TRIGGER_WORD:
-        print(f"Hej {TEACHER_NAME}! Tack för att du är här :)")
+        print(f"Hej {TEACHER_NAME}! Tack för att du är här, You saved us! :)")
 
 
 if __name__ == "__main__":
